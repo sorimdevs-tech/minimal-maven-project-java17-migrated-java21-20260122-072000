@@ -1,3 +1,4 @@
+// Migrated to Java 21 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package org.example.main;
 
 import java.io.IOException;
@@ -15,7 +16,7 @@ public class Application {
         try {
             props.load(Application.class.getClassLoader().getResourceAsStream("app.properties"));
         } catch (IOException e) {
-            throw new RuntimeException(e);
+            throw new RuntimeException // TODO: Use more specific exception types(e);
         }
         return props;
     }
